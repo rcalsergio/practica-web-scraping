@@ -1,0 +1,122 @@
+[
+  {
+    "titulo": "A Light in the Attic",
+    "precio": 51.77,
+    "rating": 3,
+    "disponible": true
+  },
+  {
+    "titulo": "Tipping the Velvet",
+    "precio": 53.74,
+    "rating": 1,
+    "disponible": true
+  },
+  {
+    "titulo": "Soumission",
+    "precio": 50.1,
+    "rating": 1,
+    "disponible": true
+  },
+  {
+    "titulo": "Sharp Objects",
+    "precio": 47.82,
+    "rating": 4,
+    "disponible": true
+  },
+  {
+    "titulo": "Sapiens: A Brief History of Humankind",
+    "precio": 54.23,
+    "rating": 5,
+    "disponible": true
+  },
+  {
+    "titulo": "The Requiem Red",
+    "precio": 22.65,
+    "rating": 1,
+    "disponible": true
+  },
+  {
+    "titulo": "The Dirty Little Secrets of Getting Your Dream Job",
+    "precio": 33.34,
+    "rating": 4,
+    "disponible": true
+  },
+  {
+    "titulo": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+    "precio": 17.93,
+    "rating": 3,
+    "disponible": true
+  },
+  {
+    "titulo": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+    "precio": 22.6,
+    "rating": 4,
+    "disponible": true
+  },
+  {
+    "titulo": "The Black Maria",
+    "precio": 52.15,
+    "rating": 1,
+    "disponible": true
+  },
+  {
+    "titulo": "Starving Hearts (Triangular Trade Trilogy, #1)",
+    "precio": 13.99,
+    "rating": 2,
+    "disponible": true
+  },
+  {
+    "titulo": "Shakespeare's Sonnets",
+    "precio": 20.66,
+    "rating": 4,
+    "disponible": true
+  },
+  {
+    "titulo": "Set Me Free",
+    "precio": 17.46,
+    "rating": 5,
+    "disponible": true
+  },
+  {
+    "titulo": "Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)",
+    "precio": 52.29,
+    "rating": 5,
+    "disponible": true
+  },
+  {
+    "titulo": "Rip it Up and Start Again",
+    "precio": 35.02,
+    "rating": 5,
+    "disponible": true
+  },
+  {
+    "titulo": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+    "precio": 57.25,
+    "rating": 3,
+    "disponible": true
+  },
+  {
+    "titulo": "Olio",
+    "precio": 23.88,
+    "rating": 1,
+    "disponible": true
+  },
+  {
+    "titulo": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+    "precio": 37.59,
+    "rating": 1,
+    "disponible": true
+  },
+  {
+    "titulo": "Libertarianism for Beginners",
+    "precio": 51.33,
+    "rating": 2,
+    "disponible": true
+  },
+  {
+    "titulo": "It's Only the Himalayas",
+    "precio": 45.17,
+    "rating": 2,
+    "disponible": true
+  }
+]
